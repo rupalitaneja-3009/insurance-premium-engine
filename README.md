@@ -2,18 +2,6 @@
 
 **Rule-based health insurance quotation platform with an independent Generative AI advisory layer**
 
-## Contents
-
-| System design | Application engineering | Operations and AI quality |
-|---|---|---|
-| [1. Project Overview](#1-project-overview) | [8. Technology Stack](#8-technology-stack) | [15. AI Evaluation Framework](#15-ai-evaluation-framework) |
-| [2. Key Capabilities](#2-key-capabilities) | [9. End-to-End Workflows](#9-end-to-end-workflows) | [16. Security and Failure Handling](#16-security-and-failure-handling) |
-| [3. System Context](#3-system-context) | [10. Sequence Diagrams](#10-sequence-diagrams) | [17. Non-Functional Requirements](#17-non-functional-requirements) |
-| [4. High-Level Design (HLD)](#4-high-level-design-hld) | [11. Database Design](#11-database-design) | [18. Deployment Architecture](#18-deployment-architecture) |
-| [5. Low-Level Design (LLD)](#5-low-level-design-lld) | [12. API Design and Contracts](#12-api-design-and-contracts) | [19. CI/CD Pipeline](#19-cicd-pipeline) |
-| [6. Component Architecture](#6-component-architecture) | [13. Dependency Injection](#13-dependency-injection) | [20. Scalability and Production Readiness](#20-scalability-and-production-readiness) |
-| [7. Architectural Design Decisions](#7-architectural-design-decisions) | [14. AI Architecture and Pricing Strategy](#14-ai-architecture-and-pricing-strategy) | [21. Limitations and Future Roadmap](#21-limitations-and-future-roadmap) |
-
 ## 1. Project Overview
 
 Health insurance quotation requires the coordination of product configuration, member-level rating factors, discounts, optional coverage and a final premium breakdown. The complexity increases when customers compare multiple plans or ask why a particular premium was calculated.
