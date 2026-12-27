@@ -104,8 +104,6 @@ flowchart TB
 
 The pricing engine has no runtime database dependency. Its rules execute in TypeScript modules; PostgreSQL and Redis are infrastructure dependencies of the stateful service workflows.
 
-Source: [gateway](api-gateway/src), [plan service](plan-service/src), [rule engine](rule-engine/src), [quote service](quote-service/src).
-
 ---
 
 ## 5. Low-Level Design (LLD)
